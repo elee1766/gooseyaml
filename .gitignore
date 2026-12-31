@@ -1,0 +1,6 @@
+tests/test_yaml
+tests/suite_cli
+bench/bench_goose
+bench/bench_libyaml
+__pycache__/
+*.pyc
